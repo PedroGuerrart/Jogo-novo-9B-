@@ -1,0 +1,13 @@
+:root{
+    --bg: #0b1020;
+    --card: #0f1724;
+    --accent: #ff6b6b;
+    --muted: #9aa7bf;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+html,body{
+    height: 100%;
+    margin: 0;
+    background: linear-gradient(180deg, var(--bg), #071023) ;
+    color: #dfe9f3;
+}
