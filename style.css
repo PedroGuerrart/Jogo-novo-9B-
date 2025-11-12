@@ -1,13 +1,96 @@
-:root{
+:root {
     --bg: #0b1020;
     --card: #0f1724;
-    --accent: #ff6b6b;
+    --accent: #ffcb6b;
+    --danger: #ff6b6b;
     --muted: #9aa7bf;
-    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: Inter, system-ui, Arial, sans-serif;
 }
-html,body{
+
+html,
+body {
     height: 100%;
     margin: 0;
-    background: linear-gradient(180deg, var(--bg), #071023) ;
-    color: #dfe9f3;
+    background: linear-gradient(180deg, var(--bg), #071023);
+    color: #dfe9f3
+}
+
+.wrap {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 18px
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px
+}
+
+h1 {
+    font-size: 20px;
+    margin: 0
+}
+
+.controls {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+.game-card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.6)
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    height: 620px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, #071022, #07182a)
+}
+
+.hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px
+}
+
+.hud .left {
+    display: flex;
+    gap: 14px;
+    align-items: center
+}
+
+.bar {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 14px
+}
+
+.btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+.help {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 13px
+}
+
+@media (max-width:700px) {
+    #gameCanvas {
+        height: 520px
+    }
 }
